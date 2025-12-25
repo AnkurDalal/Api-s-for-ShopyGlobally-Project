@@ -1,0 +1,19 @@
+{
+  "name": "api-for-shoppyglobally",
+  "version": "1.0.0",
+  "description": "This is the final project of Mastering Node Express & MongoDb",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ankur Dalal",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.2",
+    "nodemon": "^3.1.11"
+  }
+}
